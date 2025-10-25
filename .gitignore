@@ -1,0 +1,40 @@
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+.python-version
+
+# Ignore system and cache files
+.DS_Store
+.ipynb_checkpoints/
+.cache/
+*.log
+
+# Ignore installed libraries
+site-packages/
+lib/
+Lib/
+
+# Ignore Kaggle or datasets
+/input/
+.kagglehub/
+datasets/
+data/
+!data/*.txt  # keep only txt files if you want
+
+# Ignore VSCode and Codespaces files
+.vscode/
+.history/
+.gitignore~
+*.code-workspace
+
+# Ignore large binaries (optional)
+*.zip
+*.tar
+*.tar.gz
+*.exe
